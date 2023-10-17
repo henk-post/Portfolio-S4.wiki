@@ -1,5 +1,10 @@
 This wiki describes the products that demonstrate the learning outcomes for graduation at AD-ICT level.
 
+**Student name:**   Burak Arslan <br>
+**Student number:** 3368426 <br>
+**Internship company:** Kuhn Geldrop B.V. <br>
+**Internship starting date and period:** 04-09-2023, 20 weeks
+
 ## Learning outcomes
 To demonstrate the learning outcomes, the components for each learning objective are described below.
 
