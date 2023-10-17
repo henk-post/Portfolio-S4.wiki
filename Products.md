@@ -2,9 +2,9 @@ The products that are going to be delivered are shown in the flowchart below. Th
 
 ![image](https://github.com/henk-post/Portfolio-S4/assets/79155093/28c4489f-0c58-483b-b15b-fccb3f9e2619)
 
-**Product A1** : [AutoTraceFileDownloader](https://github.com/henk-post/Portfolio-S4/wiki/AutoTraceFileDownloader#autotracefiledownloader)
-**Product A2** :
-**Product A3** :
+**Product A1** : [AutoTraceFileDownloader](https://github.com/henk-post/Portfolio-S4/wiki/AutoTraceFileDownloader#autotracefiledownloader) <br>
+**Product A2** : <br>
+**Product A3** : <br>
 
-**Product B1** : 
-**Product B2** : 
+**Product B1** : <br>
+**Product B2** : <br>
