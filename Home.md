@@ -8,7 +8,7 @@ This wiki describes the products that demonstrate the learning outcomes for grad
 ## Learning outcomes
 To demonstrate the learning outcomes, the components for each learning objective are described below.
 
-1. Knowledge and skills.
+1. Knowledge and skills
 - Designing and implementing the graphical tools, where I will use my programming skills and knowledge of the required technologies, such as InfluxDB and Grafana/Chronograph.
 - Testing the tool in different scenarios to ensure that it functions correctly and produces the desired results.
 2. Communicate
