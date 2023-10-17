@@ -1,0 +1,1 @@
+The first subproduct created is the AutoTraceFileDownloader. This is a Command Line Interface application that ensures that new trace files are automatically retrieved via the MyCCI Api. 
