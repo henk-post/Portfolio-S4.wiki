@@ -1,0 +1,1 @@
+Today I presented product A to my colleagues. 
