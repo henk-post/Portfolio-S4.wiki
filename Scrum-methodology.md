@@ -13,12 +13,12 @@ As the project will be executed with scrum methodology, there will be a delivery
 every 2 weeks. So there will be a total of 6 deliveries in the 12-week period. The dates on which the 
 delivery will take place are shown below.
 
-**Delivery 1** 25-10-2023
-**Delivery 2** 8-11-2023
-**Delivery 3** 22-11-2023
-**Delivery 4** 6-12-2023
-**Delivery 5** 20-12-2023
-**Delivery 6** 10-1-2024
+**Delivery 1** 25-10-2023<br>
+**Delivery 2** 8-11-2023<br>
+**Delivery 3** 22-11-2023<br>
+**Delivery 4** 6-12-2023<br>
+**Delivery 5** 20-12-2023<br>
+**Delivery 6** 10-1-2024<br>
 
 
 ![image](https://github.com/henk-post/Portfolio-S4/assets/79155093/d4285e2a-8330-45cf-a04d-2075d286812a)
