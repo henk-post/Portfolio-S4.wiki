@@ -33,6 +33,6 @@ Their feedback on the work and their expectations for the next sprint will be as
 and action points will be recorded and used to adjust and improve the project plan.
 
 ## Azure DevOps
-
+Azure DevOps is a product from Microsoft for version control, automated builds, testing and release management. The package can be used to track an entire software application life cycle. Below, the sprint board is shown which demonstrates how the intern has participated with the sprints.
 
 ![image](https://github.com/henk-post/Portfolio-S4/assets/79155093/d4285e2a-8330-45cf-a04d-2075d286812a)
