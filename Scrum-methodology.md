@@ -13,7 +13,7 @@ As the project will be executed with scrum methodology, there will be a delivery
 every 2 weeks. So there will be a total of 6 deliveries in the 12-week period. The dates on which the 
 delivery will take place are shown below.
 
-**Delivery 1** 25-10-2023<br>
+[**Delivery 1** 25-10-2023](https://github.com/henk-post/Portfolio-S4/wiki/Sprint-delivery-(2023%E2%80%9010%E2%80%9025))<br>
 **Delivery 2** 8-11-2023<br>
 **Delivery 3** 22-11-2023<br>
 **Delivery 4** 6-12-2023<br>
